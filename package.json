@@ -1,0 +1,9 @@
+{
+  "name": "swiss-startup-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mappa interattiva delle startup svizzere con la provenienza dei fondatori. App statica dependency-free; i dati si mantengono in startups.csv e si rigenerano con build.js.",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
